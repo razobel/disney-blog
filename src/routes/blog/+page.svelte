@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Sparkles from '$lib/components/Sparkles.svelte';
   type PostModule = {
     metadata?: {
       title?: string;
@@ -20,7 +21,11 @@
     .sort((a, b) => (a.date && b.date ? b.date.localeCompare(a.date) : 0));
 </script>
 
-<h1 class="mb-6 font-display text-4xl text-magic-navy" style="font-family: var(--font-display, 'Grand Hotel', cursive)">Blog</h1>
+<div class="relative mb-6 overflow-hidden rounded-2xl">
+  <Sparkles count={10} />
+  <h1 class="relative z-10 font-display text-4xl text-magic-navy" style="font-family: var(--font-display, 'Grand Hotel', cursive)">Blog</h1>
+  
+</div>
 
 {#if posts.length === 0}
   <p>No posts yet. Check back soon!</p>

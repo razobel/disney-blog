@@ -1,8 +1,15 @@
 <script lang="ts">
+  import Sparkles from '$lib/components/Sparkles.svelte';
 </script>
 
-<h1 class="mb-2 font-display text-4xl text-magic-navy" style="font-family: var(--font-display, 'Grand Hotel', cursive)">Resume</h1>
-<p class="mb-6 text-ink/70">A snapshot of experience and skills.</p>
+<div class="relative mb-6 overflow-hidden rounded-2xl">
+  <Sparkles count={10} />
+  <div class="relative z-10">
+    <h1 class="mb-2 font-display text-4xl text-magic-navy" style="font-family: var(--font-display, 'Grand Hotel', cursive)">Resume</h1>
+    <p class="text-ink/70">A snapshot of experience and skills.</p>
+  </div>
+  
+</div>
 
 <div class="grid gap-6 sm:grid-cols-2">
   <section class="rounded-2xl border border-magic-navy/10 bg-white/80 p-6 shadow-soft">
